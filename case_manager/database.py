@@ -207,7 +207,7 @@ def get_stale_cases(threshold_days: int) -> list[Case]:
 
 DEFAULT_CONFIG = {
     "stale_threshold_days": 30,
-    "smtp_host": "smtp.gmail.com",
+    "smtp_host": "smtp.office365.com",
     "smtp_port": 587,
     "smtp_user": "",
     "smtp_password": "",
